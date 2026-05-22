@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <defs>
+    <linearGradient id="glitter" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF6B9D"/>
+      <stop offset="25%" stop-color="#C44AFF"/>
+      <stop offset="50%" stop-color="#6B9DFF"/>
+      <stop offset="75%" stop-color="#FFD700"/>
+      <stop offset="100%" stop-color="#FF6B9D"/>
+    </linearGradient>
+    <linearGradient id="shine" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="rgba(255,255,255,0.8)"/>
+      <stop offset="100%" stop-color="rgba(255,255,255,0)"/>
+    </linearGradient>
+  </defs>
+  <!-- Dumpling body -->
+  <ellipse cx="200" cy="220" rx="130" ry="110" fill="url(#glitter)" stroke="#333" stroke-width="3"/>
+  <!-- Dumpling pleats -->
+  <path d="M160 130 Q200 150 240 130" fill="none" stroke="#333" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M145 155 Q200 180 255 155" fill="none" stroke="#333" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M135 180 Q200 210 265 180" fill="none" stroke="#333" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- Dumpling top swirl -->
+  <ellipse cx="200" cy="125" rx="55" ry="30" fill="url(#glitter)" stroke="#333" stroke-width="3"/>
+  <path d="M175 120 Q200 108 215 118 Q225 125 210 130" fill="none" stroke="#333" stroke-width="2" stroke-linecap="round"/>
+  <!-- Blush cheeks -->
+  <ellipse cx="155" cy="235" rx="18" ry="12" fill="rgba(255,107,157,0.35)"/>
+  <ellipse cx="245" cy="235" rx="18" ry="12" fill="rgba(255,107,157,0.35)"/>
+  <!-- Eyes -->
+  <ellipse cx="172" cy="210" rx="8" ry="10" fill="#333"/>
+  <ellipse cx="228" cy="210" rx="8" ry="10" fill="#333"/>
+  <!-- Eye shine -->
+  <ellipse cx="175" cy="207" rx="3" ry="3" fill="white"/>
+  <ellipse cx="231" cy="207" rx="3" ry="3" fill="white"/>
+  <!-- Smile -->
+  <path d="M182 240 Q200 255 218 240" fill="none" stroke="#333" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- Sparkle dots around -->
+  <circle cx="100" cy="160" r="4" fill="#FFD700" opacity="0.8"/>
+  <circle cx="300" cy="150" r="3" fill="#FFD700" opacity="0.7"/>
+  <circle cx="85" cy="240" r="3" fill="#FFD700" opacity="0.6"/>
+  <circle cx="315" cy="230" r="4" fill="#FFD700" opacity="0.8"/>
+  <circle cx="130" cy="100" r="3" fill="#FFD700" opacity="0.7"/>
+  <circle cx="270" cy="95" r="3" fill="#FFD700" opacity="0.6"/>
+  <circle cx="200" cy="75" r="3" fill="#FFD700" opacity="0.5"/>
+  <circle cx="95" cy="300" r="2" fill="#FFD700" opacity="0.5"/>
+  <circle cx="305" cy="295" r="2" fill="#FFD700" opacity="0.5"/>
+  <!-- Star sparkles -->
+  <path d="M75 190 L78 196 L85 196 L79 201 L82 208 L75 203 L68 208 L71 201 L65 196 L72 196 Z" fill="#FFD700" opacity="0.7"/>
+  <path d="M325 180 L327 184 L332 184 L328 188 L330 192 L325 190 L320 192 L322 188 L318 184 L323 184 Z" fill="#FFD700" opacity="0.6"/>
+</svg>

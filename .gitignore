@@ -1,0 +1,39 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Build
+build/
+dist/
+out/
+.next/
+
+# OS
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+.Directory
+
+# IDE
+.vscode/
+.idea/
+*.sublime-*
+
+# Env
+.env
+.env.local
+.env.*.local
+
+# Logs
+*.log
+npm-debug.log*
+
+# Testing
+coverage/
+.nyc_output/
+
+# Git
+.git/
